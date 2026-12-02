@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Energy Cost of Useful Data in a Battery-Powered LoRaWAN Sensor Node: A Simulation Study of On-Node Filtering and Adaptive Spreading Factor"
+type: software
+version: "1.0"
+date-released: 2026-12-01
+authors:
+  - family-names: Bhandakavi
+    given-names: Jagadeshwara
+    affiliation: "Amrita Vishwa Vidyapeetham, Nagercoil, India"
+    email: jagadeshwarabhandakavi@gmail.com
+license: CC-BY-4.0
+repository-code: "https://github.com/JagadeshBhandakavi/lorawan-useful-data-energy-study"
+url: "https://lorawan-energy-study-vz8b6j.freebuff.site"
+keywords:
+  - LoRaWAN
+  - LPWAN
+  - TinyML
+  - edge inference
+  - spreading factor
+  - battery life
+  - Internet of Things
+abstract: >-
+  A seeded, reproducible simulation comparing four uplink policies for a battery-powered
+  LoRaWAN-class sensor node - send every sample at SF7, send every sample with adaptive
+  spreading factor, gate transmissions with an on-node classifier, and gate combined with
+  adaptive spreading factor - measured in energy per correctly delivered useful event.
+  Gating before adaptation reduced energy per useful event by 76.9-92.8 percent while
+  raising coverage from 66.9 to 85.0 percent at a 4 dB link margin.
+preferred-citation:
+  type: article
+  title: "Energy Cost of Useful Data in a Battery-Powered LoRaWAN Sensor Node: A Simulation Study of On-Node Filtering and Adaptive Spreading Factor"
+  authors:
+    - family-names: Bhandakavi
+      given-names: Jagadeshwara
+  year: 2026
+  month: 12
+  url: "https://lorawan-energy-study-vz8b6j.freebuff.site"
